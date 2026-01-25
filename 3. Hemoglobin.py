@@ -7,13 +7,13 @@ if gender == "Female":
     if hemoglobin >= 117 and hemoglobin <= 155:
         print("Your hemoglobin value is normal")
     if hemoglobin > 155:
-            print("Your hemoglobin value is too high")
+            print("Your hemoglobin value is high")
     if hemoglobin < 117:
-            print("Your hemoglobin value is too low")
+            print("Your hemoglobin value is low")
 if gender == "Male":
     if hemoglobin >= 134 and hemoglobin <= 167:
         print("Your hemoglobin value is normal")
     if hemoglobin > 167:
-        print("Your hemoglobin value is too high")
+        print("Your hemoglobin value is high")
     if hemoglobin < 134:
-        print("Your hemoglobin value is too low")
+        print("Your hemoglobin value is low")
